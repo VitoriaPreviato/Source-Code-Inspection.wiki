@@ -303,7 +303,7 @@
             </td>
             <td width="288" valign="top">
                 <p>
-                    4. Volta ao passo 6 do Fluxo Principal.
+                    4. Volta ao passo 1 do Fluxo Principal.
                 </p>
             </td>
         </tr>
