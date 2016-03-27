@@ -358,7 +358,7 @@
             </td>
             <td width="429" valign="top">
                 <p>
-                    Um único bilhete de transporte é impresso.
+                    A quantidade de bilhetes de transporte solicitada pelo cliente é impressa.
                 </p>
             </td>
         </tr>
@@ -406,7 +406,7 @@
             </td>
             <td width="429" valign="top">
                 <p>
-                    Um bilhete é impresso e seu valor é debitado do saldo disponível.
+                    A quantidade de bilhetes solicitada pelo cliente é impressa e o valor total destes é debitado do saldo disponível.
                 </p>
             </td>
         </tr>
@@ -468,10 +468,19 @@
         </tr>
         <tr>
             <td width="288" valign="top">
+                <p>
+                    2. O Cliente escolhe a quantidade de bilhetes que deseja.
+                </p>
+            </td>
+            <td width="288" valign="top">
+            </td>
+        </tr>
+        <tr>
+            <td width="288" valign="top">
             </td>
             <td width="288" valign="top">
                 <p>
-                    2. O Sistema verifica o saldo e emite o bilhete.
+                    3. O Sistema verifica o saldo e emite os bilhetes.
                 </p>
             </td>
         </tr>
@@ -480,7 +489,7 @@
             </td>
             <td width="288" valign="top">
                 <p>
-                    3. O sistema informa o saldo atual. Caso de Uso é encerrado.
+                    4. O sistema informa o saldo atual. Caso de Uso é encerrado.
                 </p>
             </td>
         </tr>
@@ -491,7 +500,7 @@
         <tr>
             <td width="576" colspan="2" valign="top">
                 <p align="center">
-                    <strong>Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.</strong>
+                    <strong>Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão dos bilhetes.</strong>
                 </p>
             </td>
         </tr>
